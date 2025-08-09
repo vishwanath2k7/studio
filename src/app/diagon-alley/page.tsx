@@ -12,19 +12,19 @@ const shops = [
   {
     name: "Ollivanders",
     description: "Makers of Fine Wands since 382 B.C. Where every great witch and wizard gets their first wand.",
-    image: "https://storage.googleapis.com/gweb-aip-images/prod-public/DcXhYj_ollivanders.png",
+    image: "https://i.pinimg.com/736x/cb/47/0b/cb470bab3397ae73bcf5c105bd70eea0.jpg",
     hint: "wands magic"
   },
   {
     name: "Gringotts Wizarding Bank",
     description: "The safest place on earth for anything you want to keep safe. Minting, security, and financial services.",
-    image: "https://storage.googleapis.com/gweb-aip-images/prod-public/iGg2U0_gringotts.png",
+    image: "https://i.pinimg.com/736x/99/99/20/999920478f43b0de93b22fb921725a0a.jpg",
     hint: "bank vault"
   },
   {
     name: "Flourish and Blotts",
     description: "Your one-stop shop for all required Hogwarts textbooks, spellbooks, and general magical literature.",
-    image: "https://storage.googleapis.com/gweb-aip-images/prod-public/uERj0Y_flourish_and_blotts.png",
+    image: "https://in.pinterest.com/pin/357614026680523963/",
     hint: "books library"
   },
   {
@@ -36,13 +36,13 @@ const shops = [
    {
     name: "The Leaky Cauldron",
     description: "A popular wizarding pub and inn, serving as the gateway between the Muggle world and Diagon Alley.",
-    image: "https://storage.googleapis.com/gweb-aip-images/prod-public/YgL8eH_leaky_cauldron.png",
+    image: "https://i.pinimg.com/736x/f7/73/d9/f773d966c1d7fa9eea869a6de74cf4eb.jpg",
     hint: "pub interior"
   },
   {
     name: "Madam Malkin's Robes for All Occasions",
     description: "The finest robes in the wizarding world, from Hogwarts school uniforms to elegant dress robes.",
-    image: "https://storage.googleapis.com/gweb-aip-images/prod-public/f_4h8p_madam_malkins.png",
+    image: "https://i.pinimg.com/736x/fb/a2/56/fba256add2f886373750d2d76f614a84.jpg",
     hint: "tailor shop"
   },
 ];
