@@ -24,7 +24,7 @@ const shops = [
   {
     name: "Flourish and Blotts",
     description: "Your one-stop shop for all required Hogwarts textbooks, spellbooks, and general magical literature.",
-    image: "https://in.pinterest.com/pin/357614026680523963/",
+    image: "https://i.pinimg.com/736x/23/6c/da/236cda01045836f50fe1b0a96d2bc11f.jpg",
     hint: "books library"
   },
   {

@@ -1,3 +1,4 @@
+
 'use client';
 
 import { useState, useEffect, useRef } from 'react';
@@ -117,7 +118,7 @@ export function WizardDuel() {
     setIsAttacking(false);
   };
 
-  const WizardCard = ({ name, health, avatar, children, effect }: { name: string, health: number, avatar: string, hint: string, children?: React.ReactNode, effect: string }) => (
+  const WizardCard = ({ name, health, avatar, hint, children, effect }: { name: string, health: number, avatar: string, hint: string, children?: React.ReactNode, effect: string }) => (
     <Card className="w-full max-w-sm text-center bg-card/70 backdrop-blur-sm relative overflow-hidden">
       <div className={cn("absolute inset-0 transition-opacity duration-500 pointer-events-none", effect)}></div>
       <CardHeader>
