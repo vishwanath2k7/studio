@@ -18,31 +18,31 @@ const shops = [
   {
     name: "Gringotts Wizarding Bank",
     description: "The safest place on earth for anything you want to keep safe. Minting, security, and financial services.",
-    image: "https://placehold.co/600x400.png",
+    image: "https://storage.googleapis.com/gweb-aip-images/prod-public/iGg2U0_gringotts.png",
     hint: "bank vault"
   },
   {
     name: "Flourish and Blotts",
     description: "Your one-stop shop for all required Hogwarts textbooks, spellbooks, and general magical literature.",
-    image: "https://placehold.co/600x400.png",
+    image: "https://storage.googleapis.com/gweb-aip-images/prod-public/uERj0Y_flourish_and_blotts.png",
     hint: "books library"
   },
   {
     name: "Weasleys' Wizard Wheezes",
     description: "A cornucopia of magical jokes, tricks, and contraptions. Guaranteed to cause a bit of mischief.",
-    image: "https://placehold.co/600x400.png",
+    image: "https://storage.googleapis.com/gweb-aip-images/prod-public/yH_d9c_weasleys_wizard_wheezes.png",
     hint: "joke shop"
   },
    {
     name: "The Leaky Cauldron",
     description: "A popular wizarding pub and inn, serving as the gateway between the Muggle world and Diagon Alley.",
-    image: "https://placehold.co/600x400.png",
+    image: "https://storage.googleapis.com/gweb-aip-images/prod-public/YgL8eH_leaky_cauldron.png",
     hint: "pub interior"
   },
   {
     name: "Madam Malkin's Robes for All Occasions",
     description: "The finest robes in the wizarding world, from Hogwarts school uniforms to elegant dress robes.",
-    image: "https://placehold.co/600x400.png",
+    image: "https://storage.googleapis.com/gweb-aip-images/prod-public/f_4h8p_madam_malkins.png",
     hint: "tailor shop"
   },
 ];
