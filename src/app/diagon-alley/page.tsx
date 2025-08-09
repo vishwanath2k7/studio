@@ -12,7 +12,7 @@ const shops = [
   {
     name: "Ollivanders",
     description: "Makers of Fine Wands since 382 B.C. Where every great witch and wizard gets their first wand.",
-    image: "https://placehold.co/600x400.png",
+    image: "https://storage.googleapis.com/gweb-aip-images/prod-public/DcXhYj_ollivanders.png",
     hint: "wands magic"
   },
   {
