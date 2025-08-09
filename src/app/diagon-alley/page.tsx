@@ -30,7 +30,7 @@ const shops = [
   {
     name: "Weasleys' Wizard Wheezes",
     description: "A cornucopia of magical jokes, tricks, and contraptions. Guaranteed to cause a bit of mischief.",
-    image: "https://storage.googleapis.com/gweb-aip-images/prod-public/yH_d9c_weasleys_wizard_wheezes.png",
+    image: "https://i.pinimg.com/736x/93/00/77/9300773c0d3680f629689dafd31a9d83.jpg",
     hint: "joke shop"
   },
    {
