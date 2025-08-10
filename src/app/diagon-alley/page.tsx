@@ -12,7 +12,7 @@ const shops = [
   {
     name: "Ollivanders",
     description: "Makers of Fine Wands since 382 B.C. Where every great witch and wizard gets their first wand.",
-    image: "https://i.pinimg.com/736x/cb/47/0b/cb470bab3397ae73bcf5c105bd70eea0.jpg",
+    image: "https://storage.googleapis.com/gweb-aip-images/prod-public/DcXhYj_ollivanders.png",
     hint: "wands magic"
   },
   {
@@ -42,14 +42,14 @@ const shops = [
   {
     name: "Madam Malkin's Robes for All Occasions",
     description: "The finest robes in the wizarding world, from Hogwarts school uniforms to elegant dress robes.",
-    image: "https://i.pinimg.com/736x/fb/a2/56/fba256add2f886373750d2d76f614a84.jpg",
+    image: "https://in.pinterest.com/pin/357614026680523963/",
     hint: "tailor shop"
   },
 ];
 
 export default function DiagonAlleyPage() {
   return (
-    <div className="min-h-screen bg-background">
+    <div className="min-h-screen">
       <PageHeader>Diagon Alley</PageHeader>
       <main className="container mx-auto px-4 pb-16">
         <p className="text-center text-muted-foreground mb-12 max-w-3xl mx-auto">

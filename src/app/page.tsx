@@ -31,7 +31,7 @@ export default function Home() {
   ];
 
   return (
-    <main className="flex min-h-screen flex-col items-center justify-center p-8 bg-background">
+    <main className="flex min-h-screen flex-col items-center justify-center p-8">
       <div className="text-center mb-12">
         <h1 className="font-headline text-6xl md:text-7xl font-bold text-primary tracking-wider">Hogwarts Hub</h1>
         <p className="text-muted-foreground mt-4 text-lg max-w-2xl mx-auto">
